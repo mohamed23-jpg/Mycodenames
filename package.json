@@ -1,0 +1,21 @@
+{
+  "name": "4my-codenames-backend-server",
+  "version": "5.0.0",
+  "description": "Production WebSockets Server for 4M-Y CODENAMES",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "codenames",
+    "websockets",
+    "p2p"
+  ],
+  "author": "M.ADEL",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
